@@ -1,3 +1,31 @@
+0.4.5
+-----
+
+- Adds flat filename lookup getter to `AssetCollection`.
+    - `AssetCollection.getFlatAssetFileNameLookup()`
+- Adds flat asset getter to `Manifest`. (Returns an collection of assets with flattened paths inside.)
+    - `Manifest.getFlatAssets()`
+- Adds filename-related getters to `Asset`.
+    - `Asset.getAssetFileName()`
+    - `Asset.getAssetBaseName()`
+    - `Asset.getAssetExtension()`
+
+0.4.4
+-----
+
+Modifies `MultiTask` to allow specifying a task file path from where the task is to be loaded. Now either a package name, task path, or task handler needs to be specified for a `MultiTask` in order to work.
+
+0.4.3
+-----
+
+Adds `GruntTask.addToCollection()` so all tasks can be added to collections.
+
+0.4.2
+-----
+
+- `GruntConfig.applyConfig(false)` no longer override task config but target configs.
+- Various fixes
+
 0.4.1
 -----
 
