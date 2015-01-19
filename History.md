@@ -1,3 +1,21 @@
+0.4.8
+-----
+
+Adds sub-task manipulation methods to `AliasTask`.
+
+- `.addSubTaskAfter(taskName, [taskNameAfter])`
+- `.addSubTaskBefore(taskName, [taskNameBefore])`
+
+0.4.7
+-----
+
+Adds optional troop 0.8.x dependency. Identical to 0.4.6 in all other regards.
+
+0.4.6
+-----
+
+`AliasTask` is now memoized by task name. Instantiating an `AliasTask` with a certain task name will always yield the same instance.
+
 0.4.5
 -----
 
